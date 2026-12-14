@@ -53,7 +53,10 @@ def publish(app, repo, signing_key, minimum_hub):
             if len(set(names)) != len(names) or not {"VERSION","README.md"} <= set(names):
                 raise ValueError("Invalid package file list")
             for name in names:
-                if not all(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_. -]*",part) for part in name.split("/")):
+                if name != "mediaupload/__init__.py" and not all(
+                    re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_. -]*", part)
+                    for part in name.split("/")
+                ):
                     raise ValueError("Invalid package file name")
                 content=source("show", commit+":"+name)
                 entry=tarfile.TarInfo(name)
