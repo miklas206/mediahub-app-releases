@@ -1,8 +1,8 @@
 {
   "app": "mediaupload",
-  "version": "0.1.42",
-  "sha256": "54885abb98acb571ae6820f186d97a823104718172202579b96240f98047bdbf",
-  "sourceCommit": "b9bc86a7bbd7d4d4c2418734271c07085539ce79",
+  "version": "0.1.43",
+  "sha256": "3a50a94eb7b0886ab15c08edb71358d116c596bb2fb0ab91eba59f7c1efedd46",
+  "sourceCommit": "48b5c9d6aff303b435c2257fa061c5b088872043",
   "minimumHub": "0.6.96",
-  "signature": "jh+LcLNrWKo4gZqqpAmq17m1TxZOjRDJZlpSdLd0Br1VdgEmHGuviXEM3u17J4UhTNJaQDFBAkmCF3fJtwgHBA=="
+  "signature": "k/3pDIfEPeD83UXYEiSu1AzZ8W/9hajtIO0smI2dhR8FDcldpai6phyiucBLmPbWYi1YFNvXPSm19JXJSJPiDQ=="
 }
