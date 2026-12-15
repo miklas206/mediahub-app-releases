@@ -1,7 +1,7 @@
 {
   "schema": "mediahub-packages/v1",
-  "sequence": 3,
-  "publishedAt": 1797377615,
+  "sequence": 4,
+  "publishedAt": 1797377626,
   "keyId": "0989d1a4ad9170d2",
   "apps": [
     {
@@ -14,9 +14,9 @@
     },
     {
       "app": "plex-gpu-transcoder",
-      "version": "0.4.6",
-      "sha256": "dedc3ea0661cd05da21255f77e3557b4529784f3421ddf7d19e729db23dc76b8",
-      "sourceCommit": "826318871348a87003c6890d561022af1a1f5bb4",
+      "version": "0.4.7",
+      "sha256": "4e97644b8a3b78f44623020a1c6f6892bd265cb77e4430f01f7eebb4fe7d83b6",
+      "sourceCommit": "c3ce64840f850ec3a466670488c0d1da918bbd14",
       "minimumHub": "0.6.96",
       "minimumInstaller": 1
     },
@@ -29,5 +29,5 @@
       "minimumInstaller": 1
     }
   ],
-  "signature": "NfgipIPknJSYaCXjYddSxYJWrcVqOXx+SYLOOXeM6KYPtbzwPcuNcvGZnQjUP5dRUdZDT1tcZPgvT0Xa0hgZDw=="
+  "signature": "qWzV+UoGxNxq6IXQpF8QaZfHmB63IylHYav4+WnuBzHeKmK0lSEo0V0xhg4fCRKNwwzBCVd9mlvgX9tuuMSyCw=="
 }

@@ -1,8 +1,8 @@
 {
   "app": "plex-gpu-transcoder",
-  "version": "0.4.6",
-  "sha256": "dedc3ea0661cd05da21255f77e3557b4529784f3421ddf7d19e729db23dc76b8",
-  "sourceCommit": "826318871348a87003c6890d561022af1a1f5bb4",
+  "version": "0.4.7",
+  "sha256": "4e97644b8a3b78f44623020a1c6f6892bd265cb77e4430f01f7eebb4fe7d83b6",
+  "sourceCommit": "c3ce64840f850ec3a466670488c0d1da918bbd14",
   "minimumHub": "0.6.96",
-  "signature": "LC/vu1OE16fISbmmh1mtTu/c4aZOq5uiFeXj/r1ZtUxmQtTUMliTaYMH65IG1RM8BGhdpITAqOZerRXyGI0UAw=="
+  "signature": "BGvw9QA/BnyuD6/Poe3jO29Jz7Ab9rSDQRqFs5vS6r02V4fIt335KfKgxOz+I345Wycebkt48AJi8wkqNsAFAQ=="
 }
