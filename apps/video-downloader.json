@@ -1,8 +1,8 @@
 {
   "app": "video-downloader",
-  "version": "1.4.6",
-  "sha256": "0092f1dc82d557200b9593484375cab723a499eeb936d0cbc66051f58c5c6d62",
-  "sourceCommit": "ea757234bffb357d3922e81942b1b90ec2e20386",
+  "version": "1.4.7",
+  "sha256": "e4e1f37116efa4c4b498343f48874805c1a22845ed62b0c9e13a69792bb96bfa",
+  "sourceCommit": "c8b777e2eb57b3c1d2e5dd9071ad6753d7a6a8c7",
   "minimumHub": "0.6.96",
-  "signature": "ZLuLDfj8cO7M8LKy6TFlTuW+zG+OH4Y8b2wLLZCsfn7PzDWAQXvd42Aq+WBnTZNpPWqtkrtLovVi0TdAhfCVBg=="
+  "signature": "1Vn/3XA+V3kJtbCf0VD6QBGK5x2gv0HP4Y/gSc8Vt7AQALtG6rDRkVZFuVpPit3navrcsOp4v8UXgr0eetc8Aw=="
 }
