@@ -81,8 +81,18 @@ def publish(app, repo, signing_key, minimum_hub):
         body.flush()
         signature=cmd("openssl","pkeyutl","-sign","-rawin","-inkey",str(signing_key),"-in",body.name,cwd=repo)
     manifest["signature"]=base64.b64encode(signature).decode()
-    index.write_text(json.dumps(manifest,indent=2)+"\n")
-    cmd("git","add","--",str(index),cwd=CHANNEL)
+    from catalog import build
+    prior=index.read_bytes() if index.exists() else None
+    try:
+        index.write_text(json.dumps(manifest,indent=2)+"\n")
+        catalog=build(CHANNEL,signing_key)
+    except Exception:
+        if prior is None:
+            index.unlink(missing_ok=True)
+        else:
+            index.write_bytes(prior)
+        raise
+    cmd("git","add","--",str(index),str(catalog),cwd=CHANNEL)
     cmd("git","commit","-m",f"Publish {app} {version}",cwd=CHANNEL)
     cmd("git","push","origin","HEAD:main",cwd=CHANNEL)
 
